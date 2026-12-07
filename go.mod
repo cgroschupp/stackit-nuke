@@ -13,7 +13,7 @@ require (
 	github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.1
 	github.com/stackitcloud/stackit-sdk-go/services/loadbalancer v1.17.1
 	github.com/stackitcloud/stackit-sdk-go/services/mariadb v0.29.0
-	github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.13.0
+	github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.0
 	github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.1
 	github.com/stackitcloud/stackit-sdk-go/services/redis v0.28.2
 	github.com/stackitcloud/stackit-sdk-go/services/ske v1.23.1
