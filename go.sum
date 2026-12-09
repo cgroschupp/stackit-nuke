@@ -122,6 +122,8 @@ github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.13.0 h1:lVFUq1A
 github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.13.0/go.mod h1:HAQToFb4LrI6jdOdOowApI3KLF3D0KzE9ne0Lty4wkw=
 github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.0 h1:3vN0ugfDGT2Ut/W/da6ikE6qB4k5x2o6c9MrlijFs/M=
 github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.0/go.mod h1:DizNokNz34h5AFHgryoQlDtKtkTf/EJjozusxs0zqh8=
+github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.2 h1:hsvJXhV0tARGCgI/wYryVbeximXlDlMTqBXt5jomfqk=
+github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.2/go.mod h1:L1d8BokR2gHeq6PCe/BP8Pz/2IUVbjsKGX1bK23wuC0=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.8.0 h1:oWTviJKdlUxaaARJghTjOqBbarIK+7+nH3Kc3Wxn4rQ=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.8.0/go.mod h1:yzlakB+f8ur4yAHR6lyCABO+HcEtZG3G2Faj6m5/uW8=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.9.0 h1:a6BN3e8/dDgBiUSUGbvX1z+X/kgAWa6+3Yt2fnV7ro0=
