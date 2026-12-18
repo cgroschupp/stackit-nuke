@@ -8,14 +8,14 @@ require (
 	github.com/ekristen/libnuke v1.3.0
 	github.com/fatih/color v1.19.0
 	github.com/sirupsen/logrus v1.10.2
-	github.com/stackitcloud/stackit-sdk-go/core v0.27.2
+	github.com/stackitcloud/stackit-sdk-go/core v0.27.3
 	github.com/stackitcloud/stackit-sdk-go/services/dns v0.20.2
 	github.com/stackitcloud/stackit-sdk-go/services/iaas v1.17.0
 	github.com/stackitcloud/stackit-sdk-go/services/loadbalancer v1.18.0
 	github.com/stackitcloud/stackit-sdk-go/services/mariadb v0.29.0
 	github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.15.0
 	github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.3
-	github.com/stackitcloud/stackit-sdk-go/services/redis v0.28.2
+	github.com/stackitcloud/stackit-sdk-go/services/redis v1.6.3
 	github.com/stackitcloud/stackit-sdk-go/services/ske v1.23.3
 	github.com/urfave/cli/v3 v3.15.2
 )
