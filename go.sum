@@ -166,6 +166,8 @@ github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.1 h1:BhjBTs6d
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.1/go.mod h1:sYmYHpekZbfImMjguMK0BOr/eGU0NMDbAY9+rSlwjGM=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.3 h1:gJllVdMwBRfH8SE424GWOkAYGtHyVIA03+UCBLvgsrc=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.3/go.mod h1:wxMj0aNtUk6+9QyMgRg2mNzRZGf+OGCJVs5Pa9i8Rxo=
+github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.4 h1:4EeVjyfurbts3evQ+Toom96XchWXEbM7INJnrHTwwQw=
+github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.4/go.mod h1:1sOQyQc17TDyidPvkxFQF8NQPCzuaHoU9D/iQXQCdWg=
 github.com/stackitcloud/stackit-sdk-go/services/redis v0.28.1 h1:6loJq37rLpU84HY/rzmpZrBGPz2vKqhly8mUC8NcAu0=
 github.com/stackitcloud/stackit-sdk-go/services/redis v0.28.1/go.mod h1:tAZ7VeO1wZO0Fp6gO/j96LLwgN0QbOD5qlWp+Ah3Yps=
 github.com/stackitcloud/stackit-sdk-go/services/redis v0.28.2 h1:9s8yUxXEORj/ChLLf5vGdjmMC3PhDlYRIVd4v23Uavg=
