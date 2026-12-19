@@ -12,7 +12,7 @@ require (
 	github.com/stackitcloud/stackit-sdk-go/services/dns v0.20.2
 	github.com/stackitcloud/stackit-sdk-go/services/iaas v1.17.1
 	github.com/stackitcloud/stackit-sdk-go/services/loadbalancer v1.18.1
-	github.com/stackitcloud/stackit-sdk-go/services/mariadb v0.29.0
+	github.com/stackitcloud/stackit-sdk-go/services/mariadb v0.30.0
 	github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.15.1
 	github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.3
 	github.com/stackitcloud/stackit-sdk-go/services/redis v0.28.2
