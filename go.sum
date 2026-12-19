@@ -110,6 +110,8 @@ github.com/stackitcloud/stackit-sdk-go/services/loadbalancer v1.17.3 h1:QwKAzHxy
 github.com/stackitcloud/stackit-sdk-go/services/loadbalancer v1.17.3/go.mod h1:SkKTUALEk6nTEqqkGfHI6IAouAFvRgHF5d6rlGneaYM=
 github.com/stackitcloud/stackit-sdk-go/services/loadbalancer v1.18.0 h1:ZMbUFmmK4s+kLgUTxPfKjtCWi6EV+9ekMvUfVdCnbrM=
 github.com/stackitcloud/stackit-sdk-go/services/loadbalancer v1.18.0/go.mod h1:SkKTUALEk6nTEqqkGfHI6IAouAFvRgHF5d6rlGneaYM=
+github.com/stackitcloud/stackit-sdk-go/services/loadbalancer v1.18.1 h1:yFFk3CWFjRaxGU4cRuKhPng6o+OJrzQwarWCxuEKFJs=
+github.com/stackitcloud/stackit-sdk-go/services/loadbalancer v1.18.1/go.mod h1:eo3IDDwnhLkOIsOL4nDX8JPtUseVhmdh9//o9JB9M90=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v0.28.2 h1:V1NyFrmtUlikjS5Zl1ml14++G7lvlEBTfF+v48cchwg=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v0.28.2/go.mod h1:joa89Y1dyn0j22FstRcIKfW2ada3FDxNfttxSvq27uY=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v0.29.0 h1:dLXdQRTVSkb8ttCgimbbW1fvcmMFa2BmRgyxYD2OpFE=
