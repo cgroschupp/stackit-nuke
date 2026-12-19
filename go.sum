@@ -198,6 +198,8 @@ github.com/stackitcloud/stackit-sdk-go/services/ske v1.23.1 h1:+GJfqjA0cA9uIMZwR
 github.com/stackitcloud/stackit-sdk-go/services/ske v1.23.1/go.mod h1:DXKmKBwKkBTY/Q0dS5Yxik/JjqZVeAQkS/Xzam5Hj10=
 github.com/stackitcloud/stackit-sdk-go/services/ske v1.23.3 h1:Kg3feEnaAfRgx5sSD2OCJgx2k4/R4LfiTbXYZJhB0Go=
 github.com/stackitcloud/stackit-sdk-go/services/ske v1.23.3/go.mod h1:GXzwa8a//bj669NjdRdzB9XN3VaVZACtn4F7QE9f6PQ=
+github.com/stackitcloud/stackit-sdk-go/services/ske v1.23.4 h1:6ixHh5pViJaP8ITSpup5mLX9HhjGGBQVI/FpiiAVRCU=
+github.com/stackitcloud/stackit-sdk-go/services/ske v1.23.4/go.mod h1:l7Auw1MeCO86U449Td5mvmtojIZcmxkfjgmXV84sWYo=
 github.com/stevenle/topsort v0.2.0 h1:LLWgtp34HPX6/RBDRS0kElVxGOTzGBLI1lSAa5Lb46k=
 github.com/stevenle/topsort v0.2.0/go.mod h1:ck2WG2/ZrOr6dLApQ/5Xrqy5wv3T0qhKYWE7r9tkibc=
 github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=
